@@ -14,7 +14,7 @@ This app allows users to create customizable timers that can be started and rese
 - Netlify
 - Git
 
-🔗 **GitHub Repository**: [Timer App GitHub](https://github.com/Manuelhhinojosa/timerApp)  
+
 🌐 **Live Demo**: [Timer App](https://timermhh.netlify.app)
 
 Made with ❤️ by [Manuel H Hinojosa](https://manuelhinojosa.netlify.app).
